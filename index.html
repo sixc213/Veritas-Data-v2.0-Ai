@@ -111,14 +111,14 @@
   <h2>Book a Demo</h2>
   <p class="sub">Let’s show you how Veritas can 3x your reply rates</p>
   <div class="contact">
-    <form onsubmit="sendForm(event)">
+    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
       <div class="input-group">
-        <input type="text" id="name" placeholder="Your Name" required>
-        <input type="email" id="email" placeholder="Work Email" required>
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Work Email" required>
       </div>
-      <textarea id="message" rows="4" placeholder="Tell us about your team and lead volume"></textarea>
+      <input type="text" name="company" placeholder="Company Name" style="width:100%; margin-bottom:12px">
+      <textarea name="message" rows="4" placeholder="Tell us about your team and lead volume"></textarea>
       <button type="submit" class="btn" style="margin-top:16px">Request Demo</button>
-      <p id="formMsg" style="margin-top:12px; color:var(--success)"></p>
     </form>
   </div>
 </section>
